@@ -1,70 +1,53 @@
 # 🏥 Simple Hospital Management System
 
-\<p align="center">   \<strong>A console-based Hospital Management System built with C and fundamental Data Structures.\</strong> \</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Language-C-blue?style=for-the-badge&logo=c&logoColor=white" />
+  <img src="https://img.shields.io/badge/Type-Console%20Application-orange?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Topic-Data%20Structures-purple?style=for-the-badge" />
+</p>
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Language-C-blue?style=for-the-badge&logo=c](https://img.shields.io/badge/Language-C-blue?style=for-the-badge\&logo=c)" alt="C">   \<img src="[https://img.shields.io/badge/Project-Data%20Structures-orange?style=for-the-badge](https://img.shields.io/badge/Project-Data%20Structures-orange?style=for-the-badge)" alt="Data Structures">   \<img src="[https://img.shields.io/badge/Interface-Console-lightgrey?style=for-the-badge](https://img.shields.io/badge/Interface-Console-lightgrey?style=for-the-badge)" alt="Console">   \<img src="[https://img.shields.io/badge/Status-Academic%20Project-success?style=for-the-badge](https://img.shields.io/badge/Status-Academic%20Project-success?style=for-the-badge)" alt="Academic Project"> \</p>
+<p align="center">
+  A simple Hospital Management System built using <b>C Programming Language</b> and basic Data Structures.
+</p>
 
 ---
 
-## 📌 Overview
+## 🌟 About The Project
 
-**Simple Hospital Management System** is a menu-driven C application that simulates a basic hospital patient management workflow.
+**Simple Hospital Management System** is a console-based C project that helps manage patient information and treatment priority.
 
-The project demonstrates how different data structures can be used to organize and manage patients efficiently. Patients are registered, categorized based on emergency status, assigned doctors, and treated according to priority.
-
-Emergency patients are always processed before normal patients, while a stack maintains the history of treated patients.
+It uses different data structures to register patients, organize queues, assign doctors, and maintain treatment history.
 
 ## ✨ Features
 
-- **Patient Registration** – Add patients with an ID, name, and emergency status.
-- **Patient Categorization** – Separate emergency and normal patients.
-- **Emergency Priority** – Emergency patients are treated before normal patients.
-- **Doctor Assignment** – Randomly assign one of five predefined doctors.
-- **Patient Treatment** – Process patients according to their priority.
-- **Treatment History** – Retrieve information about the most recently treated patient.
-- **Menu-Driven Interface** – Perform operations through a simple console menu.
+- 📝 Add new patients.
+- 🚨 Separate emergency and normal patients.
+- 👨‍⚕️ Assign doctors randomly.
+- 🏥 Treat patients based on priority.
+- 📋 Manage patient queues.
+- 📚 View the last treated patient.
+- 💻 Simple menu-based interface.
 
 ## 🧠 Data Structures Used
 
-The main objective of this project is to demonstrate the practical use of fundamental data structures.
+| Data Structure | Purpose |
+|---|---|
+| 🔗 Linked List | Store registered patients |
+| 🚨 Queue | Manage emergency patients |
+| 👥 Queue | Manage normal patients |
+| 📚 Stack | Store treatment history |
 
-| Data Structure         | Purpose                                                                     |
-| ---------------------- | --------------------------------------------------------------------------- |
-| Singly Linked List     | Temporarily stores newly registered patients before processing.             |
-| Emergency Queue (FIFO) | Holds emergency patients and prioritizes their treatment.                   |
-| Normal Queue (FIFO)    | Holds normal patients in arrival order.                                     |
-| Stack (LIFO)           | Maintains treated patient history and retrieves the latest treated patient. |
+**Priority Rule:** Emergency patients are treated before normal patients.
 
-### How the System Works
+## 🛠️ Built With
 
-1. **Registration:** Patient information is added to a singly linked list.
-2. **Processing:** Registered patients are assigned doctors and moved into the appropriate queue.
-3. **Prioritization:** Emergency patients are selected before normal patients.
-4. **Treatment:** The selected patient is treated and pushed onto the treatment history stack.
-5. **History:** The latest treated patient's information can be retrieved from the stack.
-
-## 👨‍⚕️ Doctor Assignment
-
-The system includes five predefined doctors:
-
-- Dr Rahman
-- Dr Karim
-- Dr Ahmed
-- Dr Sultana
-- Dr Hasan
-
-A doctor is randomly selected for each patient using C's `rand()` function.
-
-## 🛠️ Technologies Used
-
-- **C Programming Language**
-- Standard C Libraries:
-  - `stdio.h`
-  - `stdlib.h`
-  - `string.h`
-  - `time.h`
-- Dynamic Memory Allocation (`malloc()` and `free()`)
-- Fundamental Data Structures and Algorithms
+- C Programming Language
+- `stdio.h`
+- `stdlib.h`
+- `string.h`
+- `time.h`
+- Pointers and Structures
+- Dynamic Memory Allocation
 
 ## 📂 Project Structure
 
@@ -75,53 +58,35 @@ Simple-HMS/
 └── README.md
 ```
 
-## ⚙️ Getting Started
+## 🚀 How to Run
 
-### Prerequisites
-
-You need a C compiler such as GCC to build and run this project.
-
-### 1. Clone the Repository
+**1. Clone the repository**
 
 ```bash
 git clone https://github.com/tamimzarif/Simple-HMS.git
 ```
 
-### 2. Navigate to the Project Directory
+**2. Open the project folder**
 
 ```bash
 cd Simple-HMS
 ```
 
-### 3. Fix the Compilation Typo
-
-Before compiling, open `Hospital Management System.c` and find this line:
-
-```c
-processPatients();=
-```
-
-Replace it with:
-
-```c
-processPatients();
-```
-
-### 4. Compile the Program
+**3. Compile the program**
 
 ```bash
 gcc "Hospital Management System.c" -o hospital
 ```
 
-### 5. Run the Program
+**4. Run the program**
 
 ```bash
 ./hospital
 ```
 
-## 🖥️ Menu Options
+> ⚠️ Before compiling, fix the existing syntax typo `processPatients();=` in the source file to `processPatients();`.
 
-The application provides the following menu:
+## 📋 Application Menu
 
 ```text
 --- Hospital Management System ---
@@ -135,33 +100,20 @@ The application provides the following menu:
 Enter choice:
 ```
 
-| Option | Operation                                                  |
-| ------ | ---------------------------------------------------------- |
-| 1      | Register a new patient                                     |
-| 2      | Process registered patients and move them into queues      |
-| 3      | Treat the next available patient                           |
-| 4      | Display and remove the latest treated patient from history |
-| 5      | Exit the application                                       |
+## 🎯 Project Goals
 
-## 🎯 Learning Objectives
+- Understand Linked Lists, Queues, and Stacks.
+- Practice pointers and structures in C.
+- Learn FIFO and LIFO operations.
+- Understand priority-based patient management.
+- Apply Data Structures to a real-world-inspired problem.
 
-This project provides practical experience with:
+## ⚠️ Limitations
 
-- Implementing a singly linked list.
-- Understanding FIFO and LIFO operations.
-- Working with queues and stacks.
-- Using structures and pointers in C.
-- Managing dynamic memory.
-- Applying priority-based patient processing.
-- Building a menu-driven console application.
-
-## ⚠️ Project Limitations
-
-- Patient information is stored in memory and is not saved permanently.
+- Patient data is stored temporarily in memory.
+- Data is not saved after closing the program.
 - Doctor assignment is random.
-- The system uses a predefined list of five doctors.
-- It does not include a database, graphical interface, billing, or appointment scheduling.
-- The program is an academic demonstration of data structures, not a production-ready hospital system.
+- This is an academic project, not a production hospital management system.
 
 ## 👨‍💻 Author
 
@@ -172,6 +124,6 @@ This project provides practical experience with:
 
 ---
 
-\<p align="center">
-&#x20; \<strong>Built with C | Learning Data Structures Through Practical Projects 💻\</strong>
-\</p>
+<p align="center">
+  💙 <b>Made with C | Learning Data Structures by Building Projects</b> 💙
+</p>
